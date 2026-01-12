@@ -1,0 +1,24 @@
+{
+  "dependencies": {
+    "@dcloudio/vite-plugin-uni": "^3.0.0-alpha-3000020210521001",
+    "@vue/compiler-sfc": "^3.4.0",
+    "axios": "^1.12.2",
+    "pinia": "^3.0.3",
+    "uview-plus": "^3.5.5",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@dcloudio/uni-app": "^2.0.2-4080420251103001",
+    "@dcloudio/uni-cli-i18n": "^2.0.2-4080420251103001",
+    "@dcloudio/uni-cli-shared": "^2.0.2-4080420251103001",
+    "sass": "^1.93.2",
+    "sass-loader": "^10.5.2",
+    "vite": "^7.2.2",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^6.0.1"
+  },
+  "scripts": {
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin"
+  }
+}

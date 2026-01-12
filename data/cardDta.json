@@ -1,0 +1,112 @@
+{
+  "tabsData": [
+    {
+      "name": "我的发布",
+      "index": 0,
+      "list": [
+        {
+          "id": 101,
+          "cover": "/static/1.jpg",
+          "title": "魔都深夜漫游指南：外滩灯光秀最佳机位",
+          "views": 12500,
+          "likes": 580,
+          "userAvatar": "/static/avatars/avatar1.png",
+          "userName": "探城小A",
+          "statusText": "已发布"
+        },
+        {
+          "id": 102,
+          "cover": "/static/2.jpg",
+          "title": "成都小吃街暴走！三天不重样的隐藏美味",
+          "views": 8800,
+          "likes": 1200,
+          "userAvatar": "/static/avatars/avatar1.png",
+          "userName": "探城小A",
+          "statusText": "已发布"
+        },
+        {
+          "id": 103,
+          "cover": "/static/3.jpg",
+          "title": "广州老城区文艺复兴，古建筑与新潮流碰撞",
+          "views": 3100,
+          "likes": 350,
+          "userAvatar": "/static/avatars/avatar1.png",
+          "userName": "探城小A",
+          "statusText": "审核中"
+        },
+        {
+          "id": 104,
+          "cover": "/static/4.jpg",
+          "title": "山城秘境徒步：一天解锁重庆的立体交通",
+          "views": 9900,
+          "likes": 410,
+          "userAvatar": "/static/avatars/avatar1.png",
+          "userName": "探城小A",
+          "statusText": "已发布"
+        },
+        {
+          "id": 105,
+          "cover": "/static/5.jpg",
+          "title": "厦门环岛路骑行攻略，海风与日落的完美结合",
+          "views": 4500,
+          "likes": 620,
+          "userAvatar": "/static/avatars/avatar1.png",
+          "userName": "探城小A",
+          "statusText": "已发布"
+        }
+      ]
+    },
+    {
+      "name": "我的喜欢",
+      "index": 1,
+      "list": [
+        {
+          "id": 201,
+          "cover": "/static/2.jpg",
+          "title": "冬季自驾川西：冰雪下的贡嘎雪山",
+          "views": 2500,
+          "likes": 880,
+          "userAvatar": "/static/avatars/avatar2.png",
+          "userName": "阿豪爱旅行",
+          "statusText": "已喜欢"
+        },
+        {
+          "id": 202,
+          "cover": "/static/4.jpg",
+          "title": "上海咖啡地图：寻访最隐秘的复古咖啡馆",
+          "views": 1500,
+          "likes": 620,
+          "userAvatar": "/static/avatars/avatar3.png",
+          "userName": "咖啡因中毒",
+          "statusText": "已喜欢"
+        }
+      ]
+    },
+    {
+      "name": "收藏",
+      "index": 2,
+      "list": [
+        {
+          "id": 301,
+          "cover": "/static/4.jpg",
+          "title": "北京徒步：箭扣长城最美的一段",
+          "views": 7200,
+          "likes": 1500,
+          "userAvatar": "/static/avatars/avatar5.png",
+          "userName": "古都记忆",
+          "statusText": "已收藏"
+        },
+        {
+          "id": 302,
+          "cover": "/static/1.jpg",
+          "title": "环球影城全攻略，一天玩转所有项目",
+          "views": 15000,
+          "likes": 2200,
+          "userAvatar": "/static/avatars/avatar6.png",
+          "userName": "主题乐园控",
+          "statusText": "已收藏"
+        }
+      ]
+    }
+  ]
+}

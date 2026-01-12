@@ -1,0 +1,16 @@
+// jsconfig.json (创建在 CityRoamerProject 根目录)
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "checkJs": false,
+    "paths": {
+      "@/*": ["./*"]
+    }
+  },
+  // 确保你的声明文件被包含在内
+  "include": [
+    "src/**/*",
+    "pages.json",
+    "**/*.d.ts" // 关键：确保包含了所有 .d.ts 文件
+  ]
+}
